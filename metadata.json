@@ -1,0 +1,6 @@
+{
+  "name": "Virtual Space",
+  "description": "Clone apps to an isolated private sandbox with separate account logins, secure lock patterns, custom launch notes, and parallel workspace profiles.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
